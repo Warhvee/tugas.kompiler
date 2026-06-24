@@ -1,0 +1,28 @@
+CARA MENJALANKAN — KOMPILER NUSANTARA
+========================================
+
+Untuk menjalankan aplikasi ini, cukup:
+
+    1. Klik DUA KALI file:  KompilerNusantara.exe
+
+    2. Jendela aplikasi akan terbuka.
+
+    3. Pilih salah satu program contoh dari menu dropdown
+       di kiri atas (tersedia 14 contoh + opsi tulis kode sendiri).
+
+    4. Klik tombol "JALANKAN KOMPILASI".
+
+    5. Hasil kompilasi akan tampil di sebelah kanan, lengkap
+       dengan seluruh tahapan (Analisis Leksikal, Sintaksis,
+       Semantik, Optimasi, hingga Kode Akhir).
+
+    6. Jika ingin menyimpan hasilnya, klik tombol
+       "Unduh Hasil (.txt)".
+
+----------------------------------------
+Tidak perlu menginstall apa pun. Tidak perlu membuka
+terminal atau VSCode. File .exe ini sudah berisi semuanya.
+
+Source code lengkap (file .py) tetap disertakan dalam folder
+ini untuk keperluan pemeriksaan/penilaian kode program.
+----------------------------------------

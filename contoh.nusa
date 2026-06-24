@@ -1,0 +1,35 @@
+// =============================================
+// PROGRAM CONTOH — KOMPILER NUSANTARA
+// Bahasa: Nusantara (sintaks Indonesia)
+// =============================================
+
+// --- Deklarasi Variabel ---
+BUAT nama SAMA_DENGAN "Kompiler Nusantara"
+BUAT versi SAMA_DENGAN 1
+
+TAMPIL nama
+TAMPIL versi
+
+// --- Aritmetika ---
+BUAT panjang SAMA_DENGAN 12
+BUAT lebar SAMA_DENGAN 4
+BUAT luas SAMA_DENGAN panjang KALI lebar
+TAMPIL "Luas persegi panjang:"
+TAMPIL luas
+
+// --- Percabangan ---
+BUAT nilai SAMA_DENGAN 85
+JIKA (nilai LEBIH_SAMA 75) MAKA {
+    TAMPIL "Status: LULUS"
+} JIKA_TIDAK {
+    TAMPIL "Status: TIDAK LULUS"
+}
+
+// --- Perulangan ---
+BUAT hitung SAMA_DENGAN 1
+SELAMA (hitung KURANG_SAMA 5) LAKUKAN {
+    TAMPIL hitung
+    UBAH hitung JADI hitung TAMBAH 1
+}
+
+TAMPIL "Program selesai!"
